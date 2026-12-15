@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9e7">
+<title>Nuestra historia ♡ Helen & Natán</title>
+<style>
+:root{--paper:#fffaf0;--ink:#55463f;--rose:#a85f68;--pink:#f4dedc;--tape:#f0d9b5}
+*{box-sizing:border-box}body{margin:0;background:#eadbd0;color:var(--ink);font-family:Georgia,serif}
+.page{max-width:850px;margin:22px auto;padding:20px;background:var(--paper);box-shadow:0 12px 35px #60483b30;position:relative}
+.page:before{content:"";position:absolute;inset:9px;border:1px dashed #d6b6a7;pointer-events:none}
+header{text-align:center;padding:35px 15px 25px}.kicker{font:12px Arial;letter-spacing:3px;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(38px,8vw,62px);font-weight:normal;color:var(--rose);margin:12px 0}.subtitle{font-style:italic;font-size:18px}
+section{margin:20px 8px;padding:22px 17px;background:#fffdf8;border:1px solid #eedbd1;box-shadow:2px 4px 0 #ead8ce;position:relative}
+h2{font-size:25px;font-weight:normal;color:var(--rose);margin:0 0 12px}p{line-height:1.65}
+.counter{text-align:center;background:#f8e9e7}.number{font:bold clamp(34px,8vw,54px) Arial;color:var(--rose)}.counter small{font:12px Arial;letter-spacing:2px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.polaroid{background:white;padding:9px 9px 16px;box-shadow:0 3px 10px #0002;transform:rotate(-1deg)}
+.polaroid:nth-child(2){transform:rotate(2deg)}.polaroid:nth-child(3){transform:rotate(1deg)}
+.polaroid img{width:100%;height:260px;object-fit:cover;display:block}.caption{text-align:center;font-style:italic;margin:10px 0 0;font-size:14px}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.note{background:#f8e6e4;padding:17px 14px;min-height:110px;cursor:pointer;border:0;color:#704e4b;font:16px Georgia;box-shadow:2px 3px 0 #e6c9c4;transform:rotate(-1deg);text-align:left}
+.note:nth-child(even){background:#f7edda;transform:rotate(1deg)}.note span{display:block;font:12px Arial;letter-spacing:1px;text-transform:uppercase;margin-bottom:9px}
+.secret{display:none;font:15px Georgia;line-height:1.5;text-transform:none;letter-spacing:0}.note.open .secret{display:block}
+button.love{display:block;margin:16px auto 0;background:var(--rose);color:white;border:0;border-radius:30px;padding:14px 22px;font:16px Georgia;cursor:pointer}
+.bigsecret{display:none;text-align:center;background:#f8e6e4;padding:20px;margin-top:14px;font-style:italic;line-height:1.6}.bigsecret.show{display:block}
+.song{text-align:center;background:#f8eddf}a{color:var(--rose)}footer{text-align:center;padding:25px 10px 35px;font-style:italic;color:#9b6b67}
+@media(max-width:560px){.page{margin:0;padding:15px}.grid,.notes{grid-template-columns:1fr}.polaroid img{height:auto;max-height:380px;object-fit:contain;background:#f5eee8}section{margin:17px 3px;padding:19px 13px}}
+</style></head>
+<body><main class="page">
+<header><div class="kicker">Un pedacito de nosotros · desde 26.10.2026</div><h1>Nuestra historia ♡</h1><div class="subtitle">Para Natán, mi lugar bonito en este mundo.</div></header>
+<section class="counter"><h2>Todo este tiempo eligiéndonos</h2><div class="number" id="days">—</div><small>días de nuestra historia</small><p id="detail" style="margin-bottom:0"></p></section>
+<section><h2>Pedacitos de nosotros 📸</h2><div class="grid">
+<div class="polaroid"><img src="fotos/nuestro-selfie.jpg" alt="Selfie de Helen y Natán"><div class="caption">Una de mis fotos favoritas ♡</div></div>
+<div class="polaroid"><img src="fotos/nuestro-beso.jpg" alt="Helen y Natán dándose un beso"><div class="caption">Un beso para guardar siempre</div></div>
+<div class="polaroid"><img src="fotos/nuestro-recuerdo.jpg" alt="Helen y Natán juntos"><div class="caption">Otro pedacito de nosotros</div></div>
+</div></section>
+<section><h2>Unas palabras para vos 💌</h2>
+<p>Natán, no quiero que esta página sea solamente fotos y fechas. Quiero que sea un rinconcito al que puedas volver para acordarte de cuánto te quiero y de todo lo lindo que seguimos construyendo.</p>
+<p>Me gusta nuestra historia, incluso con todo lo que aprendimos por el camino. Gracias por volver a elegirme y por dejarme seguir compartiendo días con vos. Ojalá sigamos creciendo, cuidándonos y eligiéndonos cada día un poquito mejor.</p>
+<p style="text-align:right;font-style:italic">Con todo mi amor, Helen ♡</p></section>
+<section><h2>Mensajes secretos 🤫</h2><p>Tocá cada papelito para descubrirlo.</p><div class="notes">
+<button class="note" onclick="this.classList.toggle('open')"><span>✉ Abrime cuando estés triste</span><span class="secret">Respirá, mi amor. No tenés que poder con todo siempre. Estoy acá para escucharte, abrazarte y recordarte lo valioso que sos para mí. Te quiero muchísimo.</span></button>
+<button class="note" onclick="this.classList.toggle('open')"><span>✉ Abrime cuando me extrañes</span><span class="secret">Si pudiera, ahora mismo estaría cerquita tuyo. Mientras llega ese abrazo, acordate de que hay alguien pensando en vos y con muchas ganas de verte. Te mando mil besos. ♡</span></button>
+<button class="note" onclick="this.classList.toggle('open')"><span>✉ Abrime cuando dudes</span><span class="secret">No somos perfectos, pero quiero que sigamos aprendiendo a hablarnos, entendernos y cuidarnos. Mi deseo es que construyamos algo lindo, con amor, paciencia y confianza.</span></button>
+<button class="note" onclick="this.classList.toggle('open')"><span>✉ Abrime cuando necesites amor</span><span class="secret">Sos mi compañero, mi cariño y una parte muy especial de mis días. Ojalá nunca te olvides de lo mucho que significás para mí. Te elegiría en los días fáciles y también en los que cuestan.</span></button>
+</div></section>
+<section class="song"><h2>Nuestra canción 🎧</h2><p>Porque hay canciones que se sienten como nosotros.</p><strong>“Inarow” — Álvaro Díaz</strong><p><a href="https://open.spotify.com/search/inarow%20alvaro%20diaz" target="_blank" rel="noopener">Buscar nuestra canción en Spotify ♫</a></p></section>
+<section style="text-align:center"><h2>Un último mensajito…</h2><p>Para esos momentos en los que quieras sentirme un poquito más cerca.</p><button class="love" onclick="document.getElementById('final').classList.toggle('show')">Abrime cuando me extrañes ❤️</button><div id="final" class="bigsecret">Cerrá los ojitos e imaginá que te estoy abrazando fuerte. No importa cuántos kilómetros, horas o días haya entre nosotros: siempre hay un lugarcito en mi corazón que es tuyo. Te amo, Natán. ♡</div></section>
+<footer>Hecho con amor, para vos.<br>Helen & Natán · 26.10.2026</footer>
+</main>
+<script>
+const start=new Date(2026,9,26,0,0,0);
+function update(){const now=new Date();let diff=Math.max(0,now-start);const days=Math.floor(diff/86400000),hours=Math.floor(diff%86400000/3600000),mins=Math.floor(diff%3600000/60000);document.getElementById('days').textContent=days+' días';document.getElementById('detail').textContent=hours+' horas · '+mins+' minutos y contando…'}
+update();setInterval(update,60000);
+</script></body></html>
